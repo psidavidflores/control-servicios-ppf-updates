@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12.0",
-  "apkUrl": "https://raw.githubusercontent.com/psidavidflores/control-servicios-ppf-updates/main/Control%20Servicios%20PPF%20-%20Actualizacion%201.12.0.apk",
-  "sha256": "0EF88814ABB412CBC5FBDF2B6C77A52386135EE1597820B59FE07F5805D799F6",
-  "notes": "Permite cambiar la sede al editar un recorrido y agrega actualización automática desde GitHub."
+  "versionCode": 14,
+  "versionName": "1.13.0",
+  "apkUrl": "https://raw.githubusercontent.com/psidavidflores/control-servicios-ppf-updates/main/Control%20Servicios%20PPF%20-%20Actualizacion%201.13.0.apk",
+  "sha256": "D557C484128483AE50683355123D8B074E8F26A58335CC7EF0650A85FAFCAB91",
+  "notes": "Corrige la rotación de la tablet entre las dos orientaciones horizontales y conserva el actualizador GitHub."
 }
