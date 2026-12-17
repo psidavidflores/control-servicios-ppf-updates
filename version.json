@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/psidavidflores/control-servicios-ppf-updates/main/Control%20Servicios%20PPF%20-%20Actualizacion%201.15.0.apk",
-  "sha256": "E3FBCBF9ED0586554DBDE8C2FEC377FC107920C104D710F89C71A11116FDA51A",
-  "notes": "Corrige la rotación para permitir las cuatro orientaciones de la tablet sin invertir la pantalla."
+  "versionCode": 17,
+  "versionName": "1.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/psidavidflores/control-servicios-ppf-updates/main/Control%20Servicios%20PPF%20-%20Actualizacion%201.16.0.apk",
+  "sha256": "018B949A6EBD5D1EA9BF13EA1806276D1FE355C6A7747FFE981D4707E62FF6FC",
+  "notes": "Agrega un easter egg discreto al pulsar el logo superior izquierdo: La Vedo es Longa."
 }
